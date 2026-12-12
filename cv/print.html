@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV — Papa FALL</title>
+<!-- Gabarit A4 des CV téléchargeables. Ouvrir avec ?lang=fr ou ?lang=en ; les PDF sont générés par cv/build-pdf.js -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700&family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+@page{size:A4;margin:0}
+:root{--ink:#141310;--text:#2a2723;--muted:#625b4e;--gold:#C9A961;--gold-deep:#B8952F;--gold-ink:#8a6a1c;--line:rgba(184,149,47,.35);--paper:#faf7f0;--side:68mm;
+  --f-display:"Unbounded","Arial Black",sans-serif;--f-body:"IBM Plex Sans","Segoe UI",sans-serif;--f-mono:"JetBrains Mono",Consolas,monospace}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+html,body{margin:0;background:#d8d4cb}
+body{font-family:var(--f-body);color:var(--text);font-size:8.6pt;line-height:1.45}
+.page{width:210mm;height:297mm;margin:0 auto 8mm;background:#fff;display:grid;grid-template-columns:var(--side) 1fr;overflow:hidden;position:relative;page-break-after:always;break-after:page}
+.page:last-child{page-break-after:auto;break-after:auto;margin-bottom:0}
+@media print{html,body{background:#fff}.page{margin:0}}
+h1,h2,h3{margin:0;font-family:var(--f-display);font-weight:500;color:var(--ink);line-height:1.15}
+p{margin:0}
+ul{margin:0;padding-left:4mm}
+
+/* sidebar */
+.side{background:var(--ink);color:#e9e4d8;padding:11mm 7mm 9mm;display:flex;flex-direction:column;gap:5.5mm;position:relative}
+.side::after{content:"";position:absolute;right:0;top:0;bottom:0;width:1.2mm;background:linear-gradient(var(--gold),var(--gold-deep))}
+.side h2{font-family:var(--f-mono);font-size:7.2pt;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:500;display:flex;align-items:center;gap:2.5mm;margin-bottom:3mm}
+.side h2::after{content:"";flex:1;height:.3mm;background:rgba(201,169,97,.4)}
+.photo{width:36mm;height:36mm;margin:0 auto 1mm;position:relative}
+.photo img{width:100%;height:100%;border-radius:50%;object-fit:cover;display:block;box-shadow:0 0 0 1.2mm var(--ink),0 0 0 1.6mm var(--gold)}
+.logo{display:flex;justify-content:center;margin-top:auto;opacity:.9}
+.logo svg{height:13mm;width:auto;color:var(--gold)}
+.contact{display:grid;gap:2.2mm;font-size:8pt}
+.contact div{display:grid;grid-template-columns:4.5mm 1fr;gap:2mm;align-items:center;word-break:break-word}
+.contact svg{width:3.6mm;height:3.6mm;color:var(--gold)}
+.meter{display:grid;gap:1.2mm;margin-bottom:2.4mm;font-size:7.8pt}
+.meter .segs{display:flex;gap:.8mm}
+.meter .segs i{flex:1;height:1.3mm;border-radius:.4mm;background:rgba(255,255,255,.14)}
+.meter .segs i.on{background:var(--gold)}
+.langs{display:grid;grid-template-columns:1fr 1fr;gap:0 4mm}
+.chain{display:grid;gap:3mm;position:relative}
+.chain::before{content:"";position:absolute;left:2.6mm;top:3mm;bottom:3mm;width:.3mm;background:rgba(201,169,97,.5)}
+.chain .st{display:grid;grid-template-columns:5.4mm 1fr;gap:2.5mm;position:relative}
+.chain .k{width:5.4mm;height:5.4mm;border-radius:50%;border:.3mm solid var(--gold);background:var(--ink);color:var(--gold);font:500 6pt var(--f-mono);display:grid;place-items:center}
+.chain b{display:block;color:#fff;font-weight:500;font-size:8.2pt}
+.chain small{color:#b9b2a2;font-size:7.2pt;line-height:1.35;display:block}
+.chain em{font-style:normal;font-family:var(--f-mono);font-size:6.4pt;color:var(--gold)}
+.side ul.dots{list-style:none;padding:0;display:grid;gap:1.8mm;font-size:7.8pt}
+.side ul.dots li{display:grid;grid-template-columns:2.4mm 1fr;gap:2mm}
+.side ul.dots li::before{content:"";width:1.4mm;height:1.4mm;background:var(--gold);margin-top:1.4mm;transform:rotate(45deg)}
+.cert{font-size:7.8pt;color:#e9e4d8}
+.cert b{display:block;font-family:var(--f-mono);color:var(--gold);font-weight:500;font-size:7pt}
+
+/* main */
+.main{padding:11mm 11mm 8mm 10mm;display:flex;flex-direction:column;gap:4.5mm}
+.head{display:grid;gap:2mm;padding-bottom:4mm;border-bottom:.3mm solid var(--line)}
+.head .eyebrow{font-family:var(--f-mono);font-size:7pt;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink)}
+.head h1{font-size:27pt;letter-spacing:-.01em}
+.head h1 span{color:var(--gold-deep)}
+.head .title{font-family:var(--f-mono);font-size:7.8pt;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.head .tag{font-family:var(--f-display);font-size:11pt;color:var(--ink);margin-top:1mm}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);border:.3mm solid var(--line);border-radius:2.5mm;overflow:hidden}
+.kpis div{padding:2.6mm 3mm;border-right:.3mm solid var(--line);display:grid;gap:.6mm}
+.kpis div:last-child{border-right:0}
+.kpis b{font-family:var(--f-display);font-size:15pt;font-weight:500;color:var(--ink);line-height:1}
+.kpis b span{color:var(--gold-deep)}
+.kpis small{font-family:var(--f-mono);font-size:6pt;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);line-height:1.3}
+.sec h2{font-size:10.5pt;display:flex;align-items:center;gap:3mm;margin-bottom:2.4mm}
+.sec h2::before{content:"";width:6mm;height:.6mm;background:var(--gold)}
+.profile{color:var(--text);text-align:justify;hyphens:auto}
+.job{display:grid;grid-template-columns:24mm 1fr;gap:3.5mm;padding:2.4mm 0;border-top:.25mm dashed var(--line)}
+.job:first-of-type{border-top:0;padding-top:0}
+.job .when{font-family:var(--f-mono);font-size:6.8pt;color:var(--gold-ink);line-height:1.35;padding-top:.4mm}
+.job h3{font-family:var(--f-body);font-weight:600;font-size:9pt;color:var(--ink)}
+.job .org{color:var(--muted);font-size:8pt;margin-bottom:1mm}
+.job ul li{margin-bottom:.6mm}
+.job.compact{grid-template-columns:20mm 1fr;padding:.9mm 0;line-height:1.3}
+.job.compact h3{font-size:8.2pt;display:inline}
+.job.compact .org{display:inline;margin:0;font-size:7.8pt}
+.job.compact .org::before{content:" · "}
+.job.compact p{font-size:7.7pt;color:var(--text)}
+.job.compact .when{font-size:6.4pt}
+.edu{display:grid;gap:1.6mm}
+.edu div{display:grid;grid-template-columns:24mm 1fr;gap:3.5mm}
+.edu .yr{font-family:var(--f-mono);font-size:6.8pt;color:var(--gold-ink);padding-top:.4mm}
+.edu b{font-weight:600;color:var(--ink);font-size:8.6pt;display:block}
+.edu small{color:var(--muted);font-size:7.9pt}
+.foot{margin-top:auto;display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:6.4pt;color:var(--muted);letter-spacing:.06em;padding-top:2.5mm;border-top:.3mm solid var(--line)}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="data.js"></script>
+<script>
+(function(){
+  const CV=window.CV;
+  const q=new URLSearchParams(location.search).get('lang');const L=q==='en'?'en':'fr';
+  document.documentElement.lang=L;
+  const T={fr:{eyebrow:"Curriculum vitæ · Data · IA · Décision",contact:"Contact",skills:"Expertise",langs:"Langues",profile:"Profil",key:"Expériences clés",other:"Autres expériences",edu:"Formation",chain:"Méthode",cert:"Certification",int:"Centres d'intérêt",present:"à ce jour",page:"Page",months:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]},
+           en:{eyebrow:"Resume · Data · AI · Decisions",contact:"Contact",skills:"Expertise",langs:"Languages",profile:"Profile",key:"Key experience",other:"Further experience",edu:"Education",chain:"Method",cert:"Certification",int:"Interests",present:"present",page:"Page",months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}}[L];
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const fmt=s=>{if(!s)return T.present;const[y,m]=s.split('-').map(Number);return T.months[m-1]+" "+y};
+  const span=e=>e.from===e.to?fmt(e.from):fmt(e.from)+" —<br>"+fmt(e.to);
+  const ico={mail:'<path d="M3 6h18v12H3z"/><path d="m3 7 9 7 9-7"/>',phone:'<path d="M5 3h4l2 5-3 2a12 12 0 0 0 6 6l2-3 5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2"/>',pin:'<path d="M12 22s7-7.5 7-13a7 7 0 0 0-14 0c0 5.5 7 13 7 13z"/><circle cx="12" cy="9" r="2.5"/>',web:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/>',in:'<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>'};
+  const I=k=>'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">'+ico[k]+'</svg>';
+  const meter=s=>'<div class="meter"><span>'+esc(s[L])+'</span><span class="segs">'+[1,2,3,4,5].map(k=>'<i class="'+(k<=s.v?'on':'')+'"></i>').join('')+'</span></div>';
+  const c=CV.contact;
+  const LOGO='<svg viewBox="56 56 1562 2262" fill="currentColor"><path fill-rule="evenodd" d="M93.3 464.7L836.8 62L1580.3 464.7L836.8 123.9ZM93.3 1815.4L836.8 2311L1580.3 1784.4L836.8 2249.1ZM93.3 1815.4"/><path d="M836.8 1239.2C665.9 1239.2 527 1100.2 527 929.4C527 758.6 665.9 619.6 836.8 619.6C1007.6 619.6 1146.6 758.6 1146.6 929.4C1146.6 1100.2 1007.6 1239.2 836.8 1239.2ZM836.8 1239.2"/><path d="M249.6 1363.1C337.5 1363.1 389.2 1435.9 389.2 1503.2C389.2 1571 337.5 1643.3 245.7 1643.3L153.5 1643.3L153.5 1752.2L62.3 1752.2L62.3 1363.1ZM243.5 1561C277.4 1561 299.7 1533.2 299.7 1503.7C299.7 1474.3 277.4 1446.5 247.4 1446.5L153.5 1446.5L153.5 1561ZM687.6 1752.2L660.4 1677.7L495.8 1677.7L468.6 1752.2L373.5 1752.2L517.5 1363.1L638.7 1363.1L782.7 1752.2ZM525.3 1597.1L630.9 1597.1L578.1 1451.5ZM1081.6 1447L884.3 1447L884.3 1524.3L1053.3 1524.3L1053.3 1606.6L884.3 1606.6L884.3 1752.2L792 1752.2L792 1363.1L1081.6 1363.1ZM1099.3 1752.2L1099.3 1363.1L1192.7 1363.1L1192.7 1752.2ZM1516.2 1752.2L1488.9 1677.7L1324.4 1677.7L1297.2 1752.2L1202.1 1752.2L1346.1 1363.1L1467.3 1363.1L1611.2 1752.2ZM1353.9 1597.1L1459.5 1597.1L1406.7 1451.5ZM1353.9 1597.1"/></svg>';
+  // page 1 : les 4 fonctions les plus récentes en détail ; page 2 : le reste en version compacte
+  const key=CV.experience.filter(e=>e.key).slice(0,4), other=CV.experience.filter(e=>!key.includes(e));
+  const foot=n=>'<div class="foot"><span>Papa FALL · '+esc(c.email)+' · '+c.web+'</span><span>'+T.page+' '+n+' / 2</span></div>';
+
+  document.getElementById('root').innerHTML=
+  '<section class="page"><aside class="side">'+
+    '<div class="photo"><img src="../'+CV.photo+'" alt=""></div>'+
+    '<div><h2>'+T.contact+'</h2><div class="contact">'+
+      '<div>'+I('mail')+'<span>'+esc(c.email)+'</span></div><div>'+I('phone')+'<span>'+esc(c.phone)+'</span></div>'+
+      '<div>'+I('pin')+'<span>'+esc(c.location[L])+'</span></div><div>'+I('web')+'<span>'+c.web+'</span></div><div>'+I('in')+'<span>'+c.linkedin+'</span></div></div></div>'+
+    '<div><h2>'+T.skills+'</h2>'+CV.skills.map(meter).join('')+'</div>'+
+    '<div><h2>'+T.langs+'</h2><div class="langs">'+CV.languages.map(meter).join('')+'</div></div>'+
+    '<div class="logo">'+LOGO+'</div>'+
+  '</aside><main class="main">'+
+    '<header class="head"><span class="eyebrow">'+T.eyebrow+'</span><h1>Papa <span>FALL</span></h1><p class="title">'+esc(CV.title[L])+'</p><p class="tag">'+esc(CV.tagline[L])+'</p></header>'+
+    '<div class="kpis">'+CV.stats.map(s=>'<div><b>'+s.n+'<span>'+s.suffix+'</span></b><small>'+esc(s[L])+'</small></div>').join('')+'</div>'+
+    '<div class="sec"><h2>'+T.profile+'</h2><p class="profile">'+esc(CV.profile[L])+'</p></div>'+
+    '<div class="sec"><h2>'+T.key+'</h2>'+key.map(e=>'<div class="job"><div class="when">'+span(e)+'</div><div><h3>'+esc(e[L].role)+'</h3><div class="org">'+esc(e[L].place)+'</div><ul>'+e[L].pts.map(p=>'<li>'+esc(p)+'</li>').join('')+'</ul></div></div>').join('')+'</div>'+
+    foot(1)+
+  '</main></section>'+
+  '<section class="page"><aside class="side">'+
+    '<div><h2>'+T.chain+'</h2><div class="chain">'+CV.chain.map(s=>'<div class="st"><span class="k">'+s.k+'</span><div><b>'+esc(s[L][0])+'</b><small>'+esc(s[L][1])+'</small><em>'+s.tools.map(esc).join(' · ')+'</em></div></div>').join('')+'</div></div>'+
+    '<div><h2>'+T.cert+'</h2>'+CV.courses.map(x=>'<div class="cert"><b>'+x.years+'</b>'+esc(x[L])+'</div>').join('')+'</div>'+
+    '<div><h2>'+T.int+'</h2><ul class="dots">'+CV.interests.map(x=>'<li>'+esc(x[L])+'</li>').join('')+'</ul></div>'+
+    '<div class="logo">'+LOGO+'</div>'+
+  '</aside><main class="main">'+
+    '<div class="sec"><h2>'+T.edu+'</h2><div class="edu">'+CV.education.map(e=>'<div><span class="yr">'+e.years+'</span><span><b>'+esc(e[L][0])+'</b><small>'+esc(e[L][1])+'</small></span></div>').join('')+'</div></div>'+
+    '<div class="sec"><h2>'+T.other+'</h2>'+other.map(e=>'<div class="job compact"><div class="when">'+span(e)+'</div><div><h3>'+esc(e[L].role)+'</h3><div class="org">'+esc(e[L].place)+'</div>'+(e[L].pts[0]?'<p>'+esc(e[L].pts[0])+'</p>':'')+'</div></div>').join('')+'</div>'+
+    foot(2)+
+  '</main></section>';
+  document.body.dataset.ready='1';
+})();
+</script>
+</body>
+</html>
