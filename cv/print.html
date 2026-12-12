@@ -94,8 +94,8 @@ ul{margin:0;padding-left:4mm}
   const CV=window.CV;
   const q=new URLSearchParams(location.search).get('lang');const L=q==='en'?'en':'fr';
   document.documentElement.lang=L;
-  const T={fr:{eyebrow:"Curriculum vitæ · Data · IA · Décision",contact:"Contact",skills:"Expertise",langs:"Langues",profile:"Profil",key:"Expériences clés",other:"Autres expériences",edu:"Formation",chain:"Méthode",cert:"Certification",int:"Centres d'intérêt",present:"à ce jour",page:"Page",months:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]},
-           en:{eyebrow:"Resume · Data · AI · Decisions",contact:"Contact",skills:"Expertise",langs:"Languages",profile:"Profile",key:"Key experience",other:"Further experience",edu:"Education",chain:"Method",cert:"Certification",int:"Interests",present:"present",page:"Page",months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}}[L];
+  const T={fr:{eyebrow:"Curriculum vitæ · Data · IA · Décision",contact:"Contact",skills:"Expertise",langs:"Langues",profile:"Profil",key:"Expériences clés",other:"Autres expériences",edu:"Formation",chain:"Méthode",cert:"Certifications",int:"Centres d'intérêt",present:"à ce jour",page:"Page",months:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]},
+           en:{eyebrow:"Resume · Data · AI · Decisions",contact:"Contact",skills:"Expertise",langs:"Languages",profile:"Profile",key:"Key experience",other:"Further experience",edu:"Education",chain:"Method",cert:"Certifications",int:"Interests",present:"present",page:"Page",months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}}[L];
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const fmt=s=>{if(!s)return T.present;const[y,m]=s.split('-').map(Number);return T.months[m-1]+" "+y};
   const span=e=>e.from===e.to?fmt(e.from):fmt(e.from)+" —<br>"+fmt(e.to);
@@ -126,7 +126,7 @@ ul{margin:0;padding-left:4mm}
   '</main></section>'+
   '<section class="page"><aside class="side">'+
     '<div><h2>'+T.chain+'</h2><div class="chain">'+CV.chain.map(s=>'<div class="st"><span class="k">'+s.k+'</span><div><b>'+esc(s[L][0])+'</b><small>'+esc(s[L][1])+'</small><em>'+s.tools.map(esc).join(' · ')+'</em></div></div>').join('')+'</div></div>'+
-    '<div><h2>'+T.cert+'</h2>'+CV.courses.map(x=>'<div class="cert"><b>'+x.years+'</b>'+esc(x[L])+'</div>').join('')+'</div>'+
+    '<div><h2>'+T.cert+'</h2>'+'<div style="display:grid;gap:2.6mm">'+CV.courses.map(x=>'<div class="cert"><b>'+x.years+'</b>'+esc(x[L])+(x.id?'<b style="margin-top:.6mm;color:#b9b2a2">ID '+esc(x.id)+'</b>':'')+'</div>').join('')+'</div>'+'</div>'+
     '<div><h2>'+T.int+'</h2><ul class="dots">'+CV.interests.map(x=>'<li>'+esc(x[L])+'</li>').join('')+'</ul></div>'+
     '<div class="logo">'+LOGO+'</div>'+
   '</aside><main class="main">'+

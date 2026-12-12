@@ -57,6 +57,7 @@ window.CV = {
     { years: "2012 — 2014", fr: ["Diplôme de Technicien Supérieur en Statistique et Informatique Appliquée", "IEFSAGEP — Institut d'Études et de Formation en Statistique Appliquée et Gestion de Projets, Dakar"], en: ["Higher Technician Diploma, Applied Statistics & Computer Science", "IEFSAGEP — Institute of Applied Statistics and Project Management, Dakar"] }
   ],
   courses: [
+    { years: "2026", id: "260304601023077", fr: "Certification de participation (Chine) — Formation des Jeunes Leaders des partis politiques africains sur l'économie de basse altitude (drones) et l'Intelligence Artificielle au service de la transformation numérique — Jinhua University of Vocational Training", en: "Certificate of participation (China) — Young Leaders of African Political Parties training on the low-altitude economy (drones) and Artificial Intelligence for digital transformation — Jinhua University of Vocational Training" },
     { years: "2022", fr: "Certification en engagement civique — Académie africaine d'engagement civique, Université de Géorgie", en: "Certification in Civic Engagement — African Academy of Civic Engagement, University of Georgia" }
   ],
   // key: rôle mis en avant (détaillé) ; les autres apparaissent en version compacte

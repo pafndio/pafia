@@ -185,7 +185,9 @@ section{position:relative;z-index:1}
 .edu-card .yr{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.08em;color:var(--gold-ink)}
 .edu-card h3{font-size:1.0625rem;line-height:1.3}
 .edu-card p{color:var(--muted);font-size:.9375rem}
-.cert{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px;align-items:baseline;padding:16px 20px;border:1px dashed var(--line);border-radius:12px;background:var(--paper);font-size:.9375rem}
+.cert{margin-top:28px;display:grid;gap:12px;padding:16px 20px;border:1px dashed var(--line);border-radius:12px;background:var(--paper);font-size:.9375rem}
+.cert div{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:baseline}
+.cert small{grid-column:2;font-family:var(--f-mono);font-size:.6875rem;color:var(--muted);letter-spacing:.04em}
 .cert b{font-family:var(--f-mono);font-size:.75rem;color:var(--gold-ink);font-weight:500;letter-spacing:.08em}
 @media (max-width:860px){.edu{grid-template-columns:1fr}}
 
@@ -380,7 +382,7 @@ footer a:hover{color:var(--gold-ink)}
       careerEyebrow:"Parcours",careerTitle:"Plus de 10 ans de <span class=\"gold-text\">terrain et de données</span>",careerLede:"Chaque barre est une mission, placée sur l'axe du temps. Cliquez sur une ligne pour voir le détail.",
       skillsEyebrow:"Compétences",skillsTitle:"Un profil <span class=\"gold-text\">hybride</span> : statistique, IA et management",skillsPanel:"Expertise",langsPanel:"Langues",
       eduEyebrow:"Formation",eduTitle:"Statistique, informatique, <span class=\"gold-text\">intelligence artificielle</span>",intEyebrow:"Centres d'intérêt",
-      dlEyebrow:"CV",dlTitle:"Le CV complet, <span class=\"gold-text\">en PDF</span>",dlLede:"Deux pages, toutes les missions, disponible en français et en anglais.",
+      certId:"Identifiant du diplôme",dlEyebrow:"CV",dlTitle:"Le CV complet, <span class=\"gold-text\">en PDF</span>",dlLede:"Deux pages, toutes les missions, disponible en français et en anglais.",
       today:"auj.",present:"à ce jour",keyRoles:"Fonctions clés",lg:["Direction & IA","Programmes & ONG","Recherche & évaluation","Statistique & données"],
       pageTitle:"Papa FALL — Data & IA pour la décision",months:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]},
     en:{back:"← pafia.tech",dlShort:"Download resume",dl:"Download my resume (PDF)",seeCareer:"See my career →",eyebrow:"Data · AI · Decisions",chip1:"Decision",chip3:"Measured impact",
@@ -389,7 +391,7 @@ footer a:hover{color:var(--gold-ink)}
       careerEyebrow:"Career",careerTitle:"10+ years of <span class=\"gold-text\">fieldwork and data</span>",careerLede:"Each bar is an engagement placed on a timeline. Click a row to see the details.",
       skillsEyebrow:"Skills",skillsTitle:"A <span class=\"gold-text\">hybrid</span> profile: statistics, AI and management",skillsPanel:"Expertise",langsPanel:"Languages",
       eduEyebrow:"Education",eduTitle:"Statistics, computer science, <span class=\"gold-text\">artificial intelligence</span>",intEyebrow:"Interests",
-      dlEyebrow:"Resume",dlTitle:"The full resume, <span class=\"gold-text\">as a PDF</span>",dlLede:"Two pages, every engagement, available in French and English.",
+      certId:"Credential ID",dlEyebrow:"Resume",dlTitle:"The full resume, <span class=\"gold-text\">as a PDF</span>",dlLede:"Two pages, every engagement, available in French and English.",
       today:"now",present:"present",keyRoles:"Key roles",lg:["Leadership & AI","Programmes & NGOs","Research & evaluation","Statistics & data"],
       pageTitle:"Papa FALL — Data & AI for decision-making",months:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}
   };
@@ -438,7 +440,7 @@ footer a:hover{color:var(--gold-ink)}
     const sk=document.getElementById('skills');sk.innerHTML='<h3>'+esc(t.skillsPanel)+'</h3>'+meters(CV.skills);
     const lg=document.getElementById('langs');lg.innerHTML='<h3>'+esc(t.langsPanel)+'</h3>'+meters(CV.languages);
     document.getElementById('edu').innerHTML=CV.education.map(e=>'<div class="edu-card"><span class="yr">'+e.years+'</span><h3>'+esc(e[L][0])+'</h3><p>'+esc(e[L][1])+'</p></div>').join('');
-    document.getElementById('cert').innerHTML=CV.courses.map(c=>'<b>'+c.years+'</b><span>'+esc(c[L])+'</span>').join('');
+    document.getElementById('cert').innerHTML=CV.courses.map(c=>'<div><b>'+c.years+'</b><span>'+esc(c[L])+'</span>'+(c.id?'<small>'+t.certId+' : '+esc(c.id)+'</small>':'')+'</div>').join('');
     document.getElementById('interests').innerHTML=CV.interests.map(x=>'<li>'+esc(x[L])+'</li>').join('');
   }
   render(lang);
