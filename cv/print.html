@@ -106,14 +106,14 @@ ul{margin:0;padding-left:4mm}
   const LOGO='<svg viewBox="56 56 1562 2262" fill="currentColor"><path fill-rule="evenodd" d="M93.3 464.7L836.8 62L1580.3 464.7L836.8 123.9ZM93.3 1815.4L836.8 2311L1580.3 1784.4L836.8 2249.1ZM93.3 1815.4"/><path d="M836.8 1239.2C665.9 1239.2 527 1100.2 527 929.4C527 758.6 665.9 619.6 836.8 619.6C1007.6 619.6 1146.6 758.6 1146.6 929.4C1146.6 1100.2 1007.6 1239.2 836.8 1239.2ZM836.8 1239.2"/><path d="M249.6 1363.1C337.5 1363.1 389.2 1435.9 389.2 1503.2C389.2 1571 337.5 1643.3 245.7 1643.3L153.5 1643.3L153.5 1752.2L62.3 1752.2L62.3 1363.1ZM243.5 1561C277.4 1561 299.7 1533.2 299.7 1503.7C299.7 1474.3 277.4 1446.5 247.4 1446.5L153.5 1446.5L153.5 1561ZM687.6 1752.2L660.4 1677.7L495.8 1677.7L468.6 1752.2L373.5 1752.2L517.5 1363.1L638.7 1363.1L782.7 1752.2ZM525.3 1597.1L630.9 1597.1L578.1 1451.5ZM1081.6 1447L884.3 1447L884.3 1524.3L1053.3 1524.3L1053.3 1606.6L884.3 1606.6L884.3 1752.2L792 1752.2L792 1363.1L1081.6 1363.1ZM1099.3 1752.2L1099.3 1363.1L1192.7 1363.1L1192.7 1752.2ZM1516.2 1752.2L1488.9 1677.7L1324.4 1677.7L1297.2 1752.2L1202.1 1752.2L1346.1 1363.1L1467.3 1363.1L1611.2 1752.2ZM1353.9 1597.1L1459.5 1597.1L1406.7 1451.5ZM1353.9 1597.1"/></svg>';
   // page 1 : les 4 fonctions les plus récentes en détail ; page 2 : le reste en version compacte
   const key=CV.experience.filter(e=>e.key).slice(0,4), other=CV.experience.filter(e=>!key.includes(e));
-  const foot=n=>'<div class="foot"><span>Papa FALL · '+esc(c.email)+' · '+c.web+'</span><span>'+T.page+' '+n+' / 2</span></div>';
+  const foot=n=>'<div class="foot"><span>Papa FALL · '+esc(c.email)+'</span><span>'+T.page+' '+n+' / 2</span></div>';
 
   document.getElementById('root').innerHTML=
   '<section class="page"><aside class="side">'+
     '<div class="photo"><img src="../'+CV.photo+'" alt=""></div>'+
     '<div><h2>'+T.contact+'</h2><div class="contact">'+
       '<div>'+I('mail')+'<span>'+esc(c.email)+'</span></div><div>'+I('phone')+'<span>'+esc(c.phone)+'</span></div>'+
-      '<div>'+I('pin')+'<span>'+esc(c.location[L])+'</span></div><div>'+I('web')+'<span>'+c.web+'</span></div><div>'+I('in')+'<span>'+c.linkedin+'</span></div></div></div>'+
+      '<div>'+I('pin')+'<span>'+esc(c.location[L])+'</span></div><div>'+I('in')+'<span>'+c.linkedin+'</span></div></div></div>'+
     '<div><h2>'+T.skills+'</h2>'+CV.skills.map(meter).join('')+'</div>'+
     '<div><h2>'+T.langs+'</h2><div class="langs">'+CV.languages.map(meter).join('')+'</div></div>'+
     '<div class="logo">'+LOGO+'</div>'+

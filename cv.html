@@ -49,7 +49,6 @@ p{margin:0}
 .top .wrap{display:flex;align-items:center;gap:16px;padding-block:10px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo{height:46px;width:auto;display:block;color:var(--ink)}
-.brand span{font-family:var(--f-mono);font-size:var(--step--1);color:var(--muted);letter-spacing:.04em}
 .top-actions{margin-left:auto;display:flex;align-items:center;gap:10px}
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:#fff}
 .lang button{font:500 .75rem var(--f-mono);letter-spacing:.08em;border:0;background:transparent;color:var(--muted);padding:6px 11px;border-radius:999px;cursor:pointer}
@@ -61,7 +60,7 @@ p{margin:0}
 .btn-ghost:hover{background:var(--line-soft)}
 .btn svg{width:16px;height:16px}
 .top .btn{padding:9px 16px;font-size:var(--step--1)}
-@media (max-width:640px){.brand span,.top .btn .lbl{display:none}.top .btn{padding:9px 12px}}
+@media (max-width:640px){.top .btn .lbl{display:none}.top .btn{padding:9px 12px}}
 
 /* shared */
 section{position:relative;z-index:1}
@@ -222,7 +221,7 @@ footer a:hover{color:var(--gold-ink)}
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="index.html" aria-label="PAFIA"><svg class="logo" viewBox="56 56 1562 2262" fill="currentColor" role="img" aria-label="PAFIA"><path fill-rule="evenodd" d="M93.3 464.7L836.8 62L1580.3 464.7L836.8 123.9ZM93.3 1815.4L836.8 2311L1580.3 1784.4L836.8 2249.1ZM93.3 1815.4"/><path d="M836.8 1239.2C665.9 1239.2 527 1100.2 527 929.4C527 758.6 665.9 619.6 836.8 619.6C1007.6 619.6 1146.6 758.6 1146.6 929.4C1146.6 1100.2 1007.6 1239.2 836.8 1239.2ZM836.8 1239.2"/><path d="M249.6 1363.1C337.5 1363.1 389.2 1435.9 389.2 1503.2C389.2 1571 337.5 1643.3 245.7 1643.3L153.5 1643.3L153.5 1752.2L62.3 1752.2L62.3 1363.1ZM243.5 1561C277.4 1561 299.7 1533.2 299.7 1503.7C299.7 1474.3 277.4 1446.5 247.4 1446.5L153.5 1446.5L153.5 1561ZM687.6 1752.2L660.4 1677.7L495.8 1677.7L468.6 1752.2L373.5 1752.2L517.5 1363.1L638.7 1363.1L782.7 1752.2ZM525.3 1597.1L630.9 1597.1L578.1 1451.5ZM1081.6 1447L884.3 1447L884.3 1524.3L1053.3 1524.3L1053.3 1606.6L884.3 1606.6L884.3 1752.2L792 1752.2L792 1363.1L1081.6 1363.1ZM1099.3 1752.2L1099.3 1363.1L1192.7 1363.1L1192.7 1752.2ZM1516.2 1752.2L1488.9 1677.7L1324.4 1677.7L1297.2 1752.2L1202.1 1752.2L1346.1 1363.1L1467.3 1363.1L1611.2 1752.2ZM1353.9 1597.1L1459.5 1597.1L1406.7 1451.5ZM1353.9 1597.1"/></svg><span data-i18n="back">← pafia.tech</span></a>
+    <a class="brand" href="index.html" aria-label="PAFIA"><svg class="logo" viewBox="56 56 1562 2262" fill="currentColor" role="img" aria-label="PAFIA"><path fill-rule="evenodd" d="M93.3 464.7L836.8 62L1580.3 464.7L836.8 123.9ZM93.3 1815.4L836.8 2311L1580.3 1784.4L836.8 2249.1ZM93.3 1815.4"/><path d="M836.8 1239.2C665.9 1239.2 527 1100.2 527 929.4C527 758.6 665.9 619.6 836.8 619.6C1007.6 619.6 1146.6 758.6 1146.6 929.4C1146.6 1100.2 1007.6 1239.2 836.8 1239.2ZM836.8 1239.2"/><path d="M249.6 1363.1C337.5 1363.1 389.2 1435.9 389.2 1503.2C389.2 1571 337.5 1643.3 245.7 1643.3L153.5 1643.3L153.5 1752.2L62.3 1752.2L62.3 1363.1ZM243.5 1561C277.4 1561 299.7 1533.2 299.7 1503.7C299.7 1474.3 277.4 1446.5 247.4 1446.5L153.5 1446.5L153.5 1561ZM687.6 1752.2L660.4 1677.7L495.8 1677.7L468.6 1752.2L373.5 1752.2L517.5 1363.1L638.7 1363.1L782.7 1752.2ZM525.3 1597.1L630.9 1597.1L578.1 1451.5ZM1081.6 1447L884.3 1447L884.3 1524.3L1053.3 1524.3L1053.3 1606.6L884.3 1606.6L884.3 1752.2L792 1752.2L792 1363.1L1081.6 1363.1ZM1099.3 1752.2L1099.3 1363.1L1192.7 1363.1L1192.7 1752.2ZM1516.2 1752.2L1488.9 1677.7L1324.4 1677.7L1297.2 1752.2L1202.1 1752.2L1346.1 1363.1L1467.3 1363.1L1611.2 1752.2ZM1353.9 1597.1L1459.5 1597.1L1406.7 1451.5ZM1353.9 1597.1"/></svg></a>
     <div class="top-actions">
       <div class="lang" role="group" aria-label="Langue / Language">
         <button type="button" data-lang="fr" aria-pressed="true">FR</button>
@@ -366,7 +365,7 @@ footer a:hover{color:var(--gold-ink)}
 <footer>
   <div class="wrap">
     <span>© <span id="yr">2026</span> Papa FALL · PAFIA</span>
-    <span><a href="index.html">pafia.tech</a> · <a href="mailto:pafndio@gmail.com">pafndio@gmail.com</a></span>
+    <span><a href="mailto:pafndio@gmail.com">pafndio@gmail.com</a></span>
   </div>
 </footer>
 
@@ -376,7 +375,7 @@ footer a:hover{color:var(--gold-ink)}
   document.body.classList.remove('no-js');
   const CV=window.CV;
   const T={
-    fr:{back:"← pafia.tech",dlShort:"Télécharger le CV",dl:"Télécharger mon CV (PDF)",seeCareer:"Voir le parcours →",eyebrow:"Data · IA · Décision",chip1:"Décision",chip3:"Impact mesuré",
+    fr:{dlShort:"Télécharger le CV",dl:"Télécharger mon CV (PDF)",seeCareer:"Voir le parcours →",eyebrow:"Data · IA · Décision",chip1:"Décision",chip3:"Impact mesuré",
       profileEyebrow:"Profil",quote:"« La donnée n'a de valeur que lorsqu'elle <span class=\"q\">change une décision</span>. »",
       chainEyebrow:"Méthode",chainTitle:"De la donnée brute <span class=\"gold-text\">à la décision</span>",chainLede:"Une chaîne de valeur complète, maîtrisée de bout en bout : du questionnaire terrain au tableau de bord du comité de pilotage.",
       careerEyebrow:"Parcours",careerTitle:"Plus de 10 ans de <span class=\"gold-text\">terrain et de données</span>",careerLede:"Chaque barre est une mission, placée sur l'axe du temps. Cliquez sur une ligne pour voir le détail.",
@@ -385,7 +384,7 @@ footer a:hover{color:var(--gold-ink)}
       certId:"Identifiant du diplôme",dlEyebrow:"CV",dlTitle:"Le CV complet, <span class=\"gold-text\">en PDF</span>",dlLede:"Deux pages, toutes les missions, disponible en français et en anglais.",
       today:"auj.",present:"à ce jour",keyRoles:"Fonctions clés",lg:["Direction & IA","Programmes & ONG","Recherche & évaluation","Statistique & données"],
       pageTitle:"Papa FALL — Data & IA pour la décision",months:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]},
-    en:{back:"← pafia.tech",dlShort:"Download resume",dl:"Download my resume (PDF)",seeCareer:"See my career →",eyebrow:"Data · AI · Decisions",chip1:"Decision",chip3:"Measured impact",
+    en:{dlShort:"Download resume",dl:"Download my resume (PDF)",seeCareer:"See my career →",eyebrow:"Data · AI · Decisions",chip1:"Decision",chip3:"Measured impact",
       profileEyebrow:"Profile",quote:"“Data only has value when it <span class=\"q\">changes a decision</span>.”",
       chainEyebrow:"Method",chainTitle:"From raw data <span class=\"gold-text\">to decisions</span>",chainLede:"A complete value chain, mastered end to end: from the field questionnaire to the steering committee's dashboard.",
       careerEyebrow:"Career",careerTitle:"10+ years of <span class=\"gold-text\">fieldwork and data</span>",careerLede:"Each bar is an engagement placed on a timeline. Click a row to see the details.",

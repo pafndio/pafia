@@ -16,7 +16,6 @@ window.CV = {
     phone: "+221 77 344 84 85",
     phoneHref: "+221773448485",
     location: { fr: "Ouakam, Dakar — Sénégal", en: "Ouakam, Dakar — Senegal" },
-    web: "pafia.tech",
     linkedin: "linkedin.com/in/papa-fall-27b386a3"
   },
   stats: [
