@@ -43,7 +43,7 @@ window.CV = {
     { v: 5, fr: "SIG & data viz (QGIS, Tableau, Power BI)", en: "GIS & data viz (QGIS, Tableau, Power BI)" },
     { v: 5, fr: "Collecte mobile (Kobo, SurveyCTO, Magpi, ODK)", en: "Mobile data collection (Kobo, SurveyCTO, Magpi, ODK)" },
     { v: 5, fr: "Formation & mentorat", en: "Training & mentoring" },
-    { v: 4, fr: "Programmation Python / R & applications (Django, Flask, Cloud AI, API)", en: "Python / R programming & apps (Django, Flask, Cloud AI, API)" }
+    { v: 5, fr: "Programmation Python / R & applications (Django, Flask, Cloud AI, API)", en: "Python / R programming & apps (Django, Flask, Cloud AI, API)" }
   ],
   languages: [
     { v: 5, fr: "Wolof", en: "Wolof" },
