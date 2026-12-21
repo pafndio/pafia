@@ -909,4 +909,15 @@ footer{position:relative;z-index:1;border-top:1px solid var(--line);background:#
 })();
 </script>
 
+<!-- Onglet discret : aperçu du portfolio politique -->
+<style>
+.pf-tab{position:fixed;right:0;top:58%;z-index:90;display:flex;align-items:center;gap:8px;transform:translateX(calc(100% - 30px));
+  background:#141310;color:#fff;border:1px solid var(--gold);border-right:0;border-radius:12px 0 0 12px;padding:10px 14px 10px 8px;
+  font:500 .72rem "JetBrains Mono",ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;
+  box-shadow:0 10px 30px -12px rgba(0,0,0,.45);opacity:.75;transition:transform .35s cubic-bezier(.2,.7,.2,1),opacity .25s}
+.pf-tab:hover,.pf-tab:focus-visible{transform:none;opacity:1}
+.pf-tab .pf-dot{width:14px;height:14px;border-radius:50%;flex:none;background:linear-gradient(90deg,#00853F 0 33%,#FDEF42 33% 66%,#E31B23 66%);box-shadow:0 0 0 2px var(--gold)}
+@media print{.pf-tab{display:none}}
+</style>
+<a class="pf-tab" href="politique/" rel="nofollow" aria-label="Aperçu du portfolio politique"><span class="pf-dot" aria-hidden="true"></span>Portfolio politique →</a>
 </body></html>
